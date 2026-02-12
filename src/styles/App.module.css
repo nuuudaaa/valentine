@@ -1,0 +1,53 @@
+.app {
+  position: relative;
+  isolation: isolate;
+  overflow: clip;
+}
+
+.app::before,
+.app::after {
+  content: '';
+  position: fixed;
+  inset: -25vh -15vw;
+  pointer-events: none;
+}
+
+.app::before {
+  z-index: -2;
+  background:
+    radial-gradient(circle at 22% 12%, rgba(255, 255, 255, 0.09), transparent 30%),
+    radial-gradient(circle at 88% 18%, rgba(255, 255, 255, 0.07), transparent 28%),
+    linear-gradient(120deg, rgba(255, 255, 255, 0.04), transparent 36%);
+  transform: translateY(calc(var(--parallax-y) * -0.35));
+}
+
+.app::after {
+  z-index: -1;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.1) 0.7px, transparent 0.7px),
+    repeating-linear-gradient(
+      110deg,
+      rgba(255, 255, 255, 0.02) 0,
+      rgba(255, 255, 255, 0.02) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+  background-size: 15px 15px, auto;
+  opacity: 0.28;
+  transform: translateY(calc(var(--parallax-y) * -0.18));
+}
+
+.main {
+  width: min(var(--container), calc(100% - 2rem));
+  margin: 0 auto;
+  display: grid;
+  gap: 3.8rem;
+  padding: 2.2rem 0 4.5rem;
+}
+
+@media (min-width: 768px) {
+  .main {
+    width: min(var(--container), calc(100% - 4rem));
+    gap: 4.6rem;
+  }
+}

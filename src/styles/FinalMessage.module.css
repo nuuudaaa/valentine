@@ -1,0 +1,67 @@
+.section {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 520ms ease, transform 520ms ease;
+  text-align: center;
+  border: 1px solid #72757d;
+  border-radius: var(--radius);
+  padding: clamp(1.5rem, 2.7vw, 3rem);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.09), transparent),
+    var(--surface);
+  box-shadow: var(--shadow-soft);
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.stamp {
+  margin: 0 0 0.55rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+h2 {
+  font-family: 'Russo One', Impact, sans-serif;
+  font-size: clamp(1.8rem, 4.8vw, 3.2rem);
+  text-transform: uppercase;
+  margin: 0 0 0.95rem;
+}
+
+p {
+  margin: 0;
+  color: #e0e0e0;
+}
+
+.button {
+  margin-top: 1.2rem;
+  border: 2px solid #fff;
+  background: #fff;
+  color: #000;
+  border-radius: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.82rem 1.2rem;
+  box-shadow: var(--shadow-hard);
+  cursor: pointer;
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.button:hover,
+.button:focus-visible {
+  transform: translate(-3px, -3px);
+  box-shadow: 11px 11px 0 #000;
+}
+
+.surprise {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  border: 1px dashed #fff;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.05);
+}

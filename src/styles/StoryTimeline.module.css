@@ -1,0 +1,62 @@
+.section {
+  opacity: 0;
+  transform: translateY(36px);
+  transition: opacity 520ms ease, transform 520ms ease;
+}
+
+.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+h2 {
+  font-family: 'Russo One', Impact, sans-serif;
+  font-size: clamp(1.55rem, 4vw, 2.6rem);
+  margin: 0 0 1.2rem;
+  text-transform: uppercase;
+  letter-spacing: 0.045em;
+}
+
+.timeline {
+  display: grid;
+  gap: 1rem;
+}
+
+.card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.08), transparent), var(--surface-2);
+  border: 1px solid #595b62;
+  border-radius: 16px;
+  padding: 1.05rem;
+  box-shadow: var(--shadow-soft);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.card:hover {
+  transform: translate(-3px, -3px);
+  border-color: #cfcfcf;
+  box-shadow: 12px 12px 0 #000;
+}
+
+.index {
+  display: inline-block;
+  padding: 0.24rem 0.56rem;
+  border: 1px solid #fff;
+  margin-bottom: 0.65rem;
+  font-weight: 700;
+}
+
+h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.05rem;
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
+
+@media (min-width: 900px) {
+  .timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
